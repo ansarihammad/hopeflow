@@ -1,0 +1,19 @@
+package org.alphacode.hopeflow.ui
+
+enum class Screen {
+    LANDING_LOGIN,
+    DONOR_REGISTER,
+    NGO_REGISTER,
+    FORGOT_PASSWORD,
+    DONOR_HOME,
+    NEARBY_NGOS,
+    DONOR_DONATE,
+    DONOR_DONATIONS,
+    DONOR_REQUESTS,
+    DONOR_PROFILE,
+    NGO_DASHBOARD,
+    NGO_ADD_POST,
+    NGO_REQUESTS,
+    NGO_DONATIONS,
+    NGO_PROFILE
+}
